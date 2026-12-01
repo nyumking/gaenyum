@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "event": "schedule",
+  "cron": "0 22 * * 1-5",
+  "mode": "close",
+  "run_id": "46626102079",
+  "attempt": "1",
+  "commit": "1d8ff58e5a79b09101685657b4af89ca5efcb7b1",
+  "ref": "refs/heads/main",
+  "generated_at_utc": "2026-12-01T10:24:24.440030+00:00",
+  "generated_at_kst": "2026-12-01T19:24:24.440030+09:00",
+  "nominal_slot_utc": "2026-12-01T22:00:00+00:00",
+  "delay_minutes": -695.59,
+  "scheduled_slot_valid": false,
+  "report_status": "skipped_nontrading_or_wrong_window",
+  "files": {
+    "briefing.md": {
+      "sha256": "ed58d29eb4e052227c95b16bccfc63cf7795ec55345ab93f7b5d40eee95f0c7a",
+      "bytes": 2080
+    },
+    "briefing.json": {
+      "sha256": "3e4c9fa48fd93371e35b5cad308dcf8629e956cc9f8ca849c8d46ca07ae5eea6",
+      "bytes": 775
+    }
+  }
+}
