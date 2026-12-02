@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-02-premarket",
+  "generated_at": "2026-12-02T09:38:07.268729+00:00",
+  "entry_rule": "first regular-session open strictly after generation",
+  "decisions": {
+    "HIMS": {
+      "stance": "부정",
+      "signal_session": "2026-12-01",
+      "signal_close": 15.51
+    },
+    "TSLA": {
+      "stance": "긍정",
+      "signal_session": "2026-12-01",
+      "signal_close": 424.459991
+    },
+    "SPCX": {
+      "stance": "긍정",
+      "signal_session": "2026-12-01",
+      "signal_close": 137.5
+    },
+    "SOXL": {
+      "stance": "부정",
+      "signal_session": "2026-12-01",
+      "signal_close": 45.669998
+    },
+    "NVDA": {
+      "stance": "부정",
+      "signal_session": "2026-12-01",
+      "signal_close": 156.669998
+    },
+    "AMD": {
+      "stance": "부정",
+      "signal_session": "2026-12-01",
+      "signal_close": 463.700012
+    },
+    "MU": {
+      "stance": "긍정",
+      "signal_session": "2026-12-01",
+      "signal_close": 731.580017
+    }
+  }
+}
