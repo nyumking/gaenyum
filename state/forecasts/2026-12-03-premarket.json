@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-03-premarket",
+  "generated_at": "2026-12-03T14:00:04.566293+00:00",
+  "entry_rule": "first regular-session open strictly after generation",
+  "decisions": {
+    "SOXL": {
+      "stance": "중립",
+      "signal_session": "2026-12-02",
+      "signal_close": 42.099998
+    }
+  }
+}
