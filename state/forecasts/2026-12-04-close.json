@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-04-close",
+  "generated_at": "2026-12-05T03:21:17.412071+00:00",
+  "entry_rule": "first regular-session open strictly after generation",
+  "decisions": {
+    "HIMS": {
+      "stance": "중립",
+      "signal_session": "2026-12-04",
+      "signal_close": 14.87
+    },
+    "TSLA": {
+      "stance": "긍정",
+      "signal_session": "2026-12-04",
+      "signal_close": 410.649994
+    },
+    "SPCX": {
+      "stance": "중립",
+      "signal_session": "2026-12-04",
+      "signal_close": 132.009995
+    },
+    "SOXL": {
+      "stance": "중립",
+      "signal_session": "2026-12-04",
+      "signal_close": 38.200001
+    },
+    "NVDA": {
+      "stance": "부정",
+      "signal_session": "2026-12-04",
+      "signal_close": 138.809998
+    },
+    "AMD": {
+      "stance": "긍정",
+      "signal_session": "2026-12-04",
+      "signal_close": 451.140015
+    },
+    "MU": {
+      "stance": "긍정",
+      "signal_session": "2026-12-04",
+      "signal_close": 727.080017
+    }
+  }
+}
