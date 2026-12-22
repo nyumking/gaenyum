@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "event": "schedule",
+  "cron": "0 12 * * 1-5",
+  "mode": "premarket",
+  "run_id": "51135638032",
+  "attempt": "1",
+  "commit": "1d8ff58e5a79b09101685657b4af89ca5efcb7b1",
+  "ref": "refs/heads/main",
+  "generated_at_utc": "2026-12-22T18:26:16.389478+00:00",
+  "generated_at_kst": "2026-12-23T03:26:16.389478+09:00",
+  "nominal_slot_utc": "2026-12-22T12:00:00+00:00",
+  "delay_minutes": 386.27,
+  "scheduled_slot_valid": false,
+  "report_status": "skipped_nontrading_or_wrong_window",
+  "files": {
+    "briefing.md": {
+      "sha256": "5f68adacabc08caf5661673ac46ddb5a6c35dc433621dd7ec8cda4ec2df34164",
+      "bytes": 2084
+    },
+    "briefing.json": {
+      "sha256": "07fb1182a1deaa79d1c3fdb45a6b3e3335fb3dbc6b27fcd4cb842156e7bc8c86",
+      "bytes": 779
+    }
+  }
+}
