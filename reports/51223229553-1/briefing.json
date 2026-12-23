@@ -1,0 +1,6565 @@
+{
+  "schema_version": "3.1",
+  "generated_at_utc": "2026-12-23T01:57:48.218063+00:00",
+  "generated_at_kst": "2026-12-23T10:57:48.218063+09:00",
+  "mode": "close",
+  "context": {
+    "last_completed_session": "2026-12-22",
+    "market_date": "2026-12-22",
+    "scheduled_session_valid": true
+  },
+  "status": "degraded",
+  "symbols": {
+    "HIMS": {
+      "listing": {
+        "name": "Hims & Hers Health, Inc. Class A Common Stock",
+        "exchange": "N",
+        "etf": "N",
+        "test_issue": "N",
+        "financial_status": null,
+        "source": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt",
+        "file_created_at": "2026-12-22T20:41:00-05:00",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "status": "verified",
+        "expected_name_fragment": "Hims",
+        "caveat": "공식 디렉터리 등재 확인은 실시간 거래정지·상장 유지 보장이 아님"
+      },
+      "missing": [
+        "일봉 검증 실패: ValueError: nonfinite or missing OHLCV",
+        "동일 거래일 종가/거래량 독립 교차검증 미통과",
+        "원문·기업 공시 교차검증과 매출/이익 영향 수치 확인 전까지 투자 촉매로 확정하지 않음",
+        "공식 공시 수집 실패: HTTPError"
+      ],
+      "indicators": null,
+      "quote": null,
+      "crosscheck": {
+        "status": "missing"
+      },
+      "news": {
+        "source": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=HIMS&region=US&lang=en-US",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "items": [
+          {
+            "title": "Hims & Hers Soars 12% in a Week as It Adds Apple Health and Novo’s Glemway. Time to Buy?",
+            "url": "https://www.tikr.com/blog/hims-hers-stock-apple-health-glemway?ref=yahoofinance&tlnk=yf-261222-2x6vm2fj&.tsrc=rss",
+            "published_at": "2026-12-22T15:06:51+00:00",
+            "verification": "original_retrieved_unsubstantiated",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "url": "https://www.tikr.com/blog/hims-hers-stock-apple-health-glemway?ref=yahoofinance&tlnk=yf-261222-2x6vm2fj&.tsrc=rss",
+              "retrieved_at": "2026-12-23T01:57:52.420542+00:00",
+              "sha256": "1bb3e0bb3c3913ceae4b32795a0d9fb78225be71d3ea9cf84f7df059c42df220",
+              "bytes": 209462,
+              "title": "Hims & Hers Soars 12% in a Week as It Adds Apple Health and Novo’s Glemway. Time to Buy?",
+              "published_at": "2026-12-22T15:23:00+00:00",
+              "word_count": 512
+            },
+            "verified_official_links": [],
+            "supported_claims": [],
+            "reason": "원문 조회·발행시각·종목 관련성 확인. 공식 자료와 수치/기간이 일치한 주장만 별도 표시; 가격 인과관계 미확정."
+          },
+          {
+            "title": "Hims & Hers Near a 2-Year Low—Can New Treatments Revive the Stock?",
+            "url": "https://www.marketbeat.com/articles/hims-and-hers-near-a-2-year-low-can-new-treatments-revive-the-stock/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+            "published_at": "2026-12-21T17:05:00+00:00",
+            "verification": "original_unavailable",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "status": "unavailable",
+              "error": "HTTPError",
+              "http_status": 403
+            }
+          },
+          {
+            "title": "Hims & Hers Adds Novo's Glemway® to Weight Loss Offering Following FDA Approval",
+            "url": "https://finance.yahoo.com/healthcare/articles/hims-hers-adds-novos-glemway-221000921.html?.tsrc=rss",
+            "published_at": "2026-12-18T22:10:00+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Hims Expands Erectile Dysfunction Care With New Daily Tropical Gummy and On-Demand Oral Spray",
+            "url": "https://finance.yahoo.com/healthcare/articles/hims-expands-erectile-dysfunction-care-141500709.html?.tsrc=rss",
+            "published_at": "2026-12-18T14:15:00+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond",
+            "url": "https://www.fool.com/coverage/better-buy/2026/12/16/hims-and-hers-health-vs-intuitive-surgical-here-s-the-stock-i-d-favor-for-2027-and-beyond/?.tsrc=rss",
+            "published_at": "2026-12-16T20:38:42+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Hims & Hers Sinks 15% in a Week as Four Firms Slash Their Targets. Has the Street Cut Enough?",
+            "url": "https://www.tikr.com/blog/hims-hers-sinks-15-in-a-week-as-four-firms-slash-their-targets-has-the-street-cut-enough?ref=yahoofinance&tlnk=yf-261216-pr5fj6wx&.tsrc=rss",
+            "published_at": "2026-12-16T09:49:35+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Novo Nordisk files ITC complaint over semaglutide imports",
+            "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-files-itc-complaint-163913608.html?.tsrc=rss",
+            "published_at": "2026-12-21T16:39:13+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "HIMS Expands Weight Loss Platform With Novo's Latest Drug Glemway",
+            "url": "https://finance.yahoo.com/healthcare/articles/hims-expands-weight-loss-platform-162100385.html?.tsrc=rss",
+            "published_at": "2026-12-21T16:21:00+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          }
+        ],
+        "missing": [
+          "확인 불가·유료·동영상·예산 초과 기사는 미검증 유지. 원문 접근 성공과 사실 대조 성공은 구분."
+        ],
+        "verification_summary": {
+          "not_attempted_budget": 6,
+          "original_retrieved_unsubstantiated": 1,
+          "original_unavailable": 1
+        }
+      },
+      "official_filings": {
+        "status": "unavailable",
+        "items": [],
+        "error": "HTTPError",
+        "http_status": 403,
+        "endpoint": "https://data.sec.gov/submissions/CIK0001773751.json"
+      },
+      "scenario": {
+        "stance": "판단 보류",
+        "horizon": "5–20 거래일 (약 1주–1개월)",
+        "reason": "상장 식별·데이터·교차검증 중 미충족 항목 존재",
+        "cases": [],
+        "basis": "완료된 정규장 일봉만 사용; 장전 뉴스·시세·매크로가 검증된 종합 투자판단은 아님"
+      }
+    },
+    "TSLA": {
+      "listing": {
+        "name": "Tesla, Inc.  - Common Stock",
+        "exchange": "NASDAQ",
+        "etf": "N",
+        "test_issue": "N",
+        "financial_status": "N",
+        "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
+        "file_created_at": "2026-12-22T20:41:00-05:00",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "status": "verified",
+        "expected_name_fragment": "Tesla",
+        "caveat": "공식 디렉터리 등재 확인은 실시간 거래정지·상장 유지 보장이 아님"
+      },
+      "missing": [
+        "일봉 검증 실패: ValueError: nonfinite or missing OHLCV",
+        "동일 거래일 종가/거래량 독립 교차검증 미통과",
+        "원문·기업 공시 교차검증과 매출/이익 영향 수치 확인 전까지 투자 촉매로 확정하지 않음",
+        "공식 공시 수집 실패: HTTPError"
+      ],
+      "indicators": null,
+      "quote": null,
+      "crosscheck": {
+        "status": "missing"
+      },
+      "news": {
+        "source": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TSLA&region=US&lang=en-US",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "items": [
+          {
+            "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
+            "url": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html?.tsrc=rss",
+            "published_at": "2026-12-23T00:30:00+00:00",
+            "verification": "original_retrieved_unsubstantiated",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "url": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html?.tsrc=rss",
+              "retrieved_at": "2026-12-23T01:57:53.393929+00:00",
+              "sha256": "e89b4179b5e3bedb808530728de2aa3e5be4a4da1a8497f84172546036803ee5",
+              "bytes": 1060438,
+              "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
+              "published_at": "2026-12-23T00:30:00+00:00",
+              "word_count": 974
+            },
+            "verified_official_links": [],
+            "supported_claims": [],
+            "reason": "원문 조회·발행시각·종목 관련성 확인. 공식 자료와 수치/기간이 일치한 주장만 별도 표시; 가격 인과관계 미확정."
+          },
+          {
+            "title": "Musk: “The Limiting Factor for AI Deployment Is Fundamentally Electrical Power.” That’s Good News for Tesla Energy",
+            "url": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm&.tsrc=rss",
+            "published_at": "2026-12-22T23:50:16+00:00",
+            "verification": "original_retrieved_unsubstantiated",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "url": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm&.tsrc=rss",
+              "retrieved_at": "2026-12-23T01:57:53.659590+00:00",
+              "sha256": "f221c7ed08e5368fbcc2dbd6974b9aa01e7b902bf66ec174350c2adabe2d2fe5",
+              "bytes": 224956,
+              "title": "Musk: “The Limiting Factor for AI Deployment Is Fundamentally Electrical Power.” That’s Good News for Tesla",
+              "published_at": "2026-12-23T00:08:00+00:00",
+              "word_count": 727
+            },
+            "verified_official_links": [],
+            "supported_claims": [],
+            "reason": "원문 조회·발행시각·종목 관련성 확인. 공식 자료와 수치/기간이 일치한 주장만 별도 표시; 가격 인과관계 미확정."
+          },
+          {
+            "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
+            "url": "https://www.fool.com/investing/2026/12/22/is-rivian-the-next-tesla-or-the-next-lucid-1-number-will-decide/?.tsrc=rss",
+            "published_at": "2026-12-22T21:50:02+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?",
+            "url": "https://finance.yahoo.com/technology/ai/articles/tesla-applied-permit-test-autonomous-214724020.html?.tsrc=rss",
+            "published_at": "2026-12-22T21:47:24+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Tesla’s $8 Billion Chip Gamble: What Do Shareholders Get?",
+            "url": "https://247wallst.com/technology-3/2026/12/22/teslas-8-billion-chip-gamble-what-do-shareholders-get/?.tsrc=rss",
+            "published_at": "2026-12-22T20:16:15+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+            "url": "https://www.fool.com/investing/2026/12/22/prediction-these-will-be-spacexs-and-teslas-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/?.tsrc=rss",
+            "published_at": "2026-12-22T19:42:01+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Morgan Stanley’s 2027 Outlook: What’s Next for SpaceX and Tesla?",
+            "url": "https://finance.yahoo.com/technology/articles/morgan-stanley-2027-outlook-next-193244986.html?.tsrc=rss",
+            "published_at": "2026-12-22T19:32:44+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Morgan Stanley Sees a 2027 Twist for SpaceX and Tesla Stocks",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-2027-twist-171050744.html?.tsrc=rss",
+            "published_at": "2026-12-22T17:10:50+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          }
+        ],
+        "missing": [
+          "확인 불가·유료·동영상·예산 초과 기사는 미검증 유지. 원문 접근 성공과 사실 대조 성공은 구분."
+        ],
+        "verification_summary": {
+          "not_attempted_budget": 6,
+          "original_retrieved_unsubstantiated": 2
+        }
+      },
+      "official_filings": {
+        "status": "unavailable",
+        "items": [],
+        "error": "HTTPError",
+        "http_status": 403,
+        "endpoint": "https://data.sec.gov/submissions/CIK0001318605.json"
+      },
+      "scenario": {
+        "stance": "판단 보류",
+        "horizon": "5–20 거래일 (약 1주–1개월)",
+        "reason": "상장 식별·데이터·교차검증 중 미충족 항목 존재",
+        "cases": [],
+        "basis": "완료된 정규장 일봉만 사용; 장전 뉴스·시세·매크로가 검증된 종합 투자판단은 아님"
+      }
+    },
+    "SPCX": {
+      "listing": {
+        "name": "Space Exploration Technologies Corp. - Class A Common Stock",
+        "exchange": "NASDAQ",
+        "etf": "N",
+        "test_issue": "N",
+        "financial_status": "N",
+        "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
+        "file_created_at": "2026-12-22T20:41:00-05:00",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "status": "verified",
+        "expected_name_fragment": "Space",
+        "caveat": "공식 디렉터리 등재 확인은 실시간 거래정지·상장 유지 보장이 아님"
+      },
+      "missing": [
+        "일봉 검증 실패: ValueError: nonfinite or missing OHLCV",
+        "동일 거래일 종가/거래량 독립 교차검증 미통과",
+        "원문·기업 공시 교차검증과 매출/이익 영향 수치 확인 전까지 투자 촉매로 확정하지 않음",
+        "공식 공시 수집 실패: HTTPError"
+      ],
+      "indicators": null,
+      "quote": null,
+      "crosscheck": {
+        "status": "missing"
+      },
+      "news": {
+        "source": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=SPCX&region=US&lang=en-US",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "items": [
+          {
+            "title": "SpaceX completes 'double catch' of booster rocket, Starship vehicle",
+            "url": "https://finance.yahoo.com/video/spacex-completes-double-catch-of-booster-rocket-starship-vehicle-213308407.html?.tsrc=rss",
+            "published_at": "2026-12-22T21:33:08+00:00",
+            "verification": "video_transcript_unavailable",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "status": "unsupported_video"
+            }
+          },
+          {
+            "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+            "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK?.tsrc=rss",
+            "published_at": "2026-12-23T01:27:22+00:00",
+            "verification": "original_unavailable",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "status": "unavailable",
+              "error": "HTTPError",
+              "http_status": 403
+            }
+          },
+          {
+            "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss",
+            "published_at": "2026-12-23T00:30:20+00:00",
+            "verification": "original_unavailable",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "status": "unavailable",
+              "error": "HTTPError",
+              "http_status": 403
+            }
+          },
+          {
+            "title": "Dan Ives Raises SpaceX Price Target To $250 After First Full Starship Recovery, Sets $200 Anthropic Bull Case",
+            "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-raises-space-x-price-target-to-250-after-first-full-starship-recovery-sets-200-anthropic-bull-case/cNdK2nwRaIh?.tsrc=rss",
+            "published_at": "2026-12-23T00:10:12+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Here is Why SpaceX (SPCX) Ranks Among the Biggest Companies in the World",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/why-spacex-spcx-ranks-among-235931678.html?.tsrc=rss",
+            "published_at": "2026-12-22T23:59:31+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-spacex-falls-as-tech-stocks-sell-off-amid-starship-s-historic-return/?.tsrc=rss",
+            "published_at": "2026-12-22T23:17:14+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "SpaceX's Starship Flight 16 Catches Super Heavy Booster For First Time",
+            "url": "https://www.fool.com/investing/2026/12/22/spacexs-starship-flight-16-catches-super-heavy-booster-for-first-time/?.tsrc=rss",
+            "published_at": "2026-12-22T22:10:01+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Musk Says Grok 4.8 Is Coming This Week, but Claude Just Beat Grok 4.7 for Pennies on the Dollar",
+            "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64394282/grok-48-claude-coding-test?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+            "published_at": "2026-12-22T22:00:05+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          }
+        ],
+        "missing": [
+          "확인 불가·유료·동영상·예산 초과 기사는 미검증 유지. 원문 접근 성공과 사실 대조 성공은 구분."
+        ],
+        "verification_summary": {
+          "not_attempted_budget": 5,
+          "original_unavailable": 2,
+          "video_transcript_unavailable": 1
+        }
+      },
+      "official_filings": {
+        "status": "unavailable",
+        "items": [],
+        "error": "HTTPError",
+        "http_status": 403,
+        "endpoint": "https://data.sec.gov/submissions/CIK0001181412.json"
+      },
+      "scenario": {
+        "stance": "판단 보류",
+        "horizon": "5–20 거래일 (약 1주–1개월)",
+        "reason": "상장 식별·데이터·교차검증 중 미충족 항목 존재",
+        "cases": [],
+        "basis": "완료된 정규장 일봉만 사용; 장전 뉴스·시세·매크로가 검증된 종합 투자판단은 아님"
+      }
+    },
+    "SOXL": {
+      "listing": {
+        "name": "Direxion Daily Semiconductor Bull 3X ETF",
+        "exchange": "P",
+        "etf": "Y",
+        "test_issue": "N",
+        "financial_status": null,
+        "source": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt",
+        "file_created_at": "2026-12-22T20:41:00-05:00",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "status": "verified",
+        "expected_name_fragment": "Daily Semiconductor Bull",
+        "caveat": "공식 디렉터리 등재 확인은 실시간 거래정지·상장 유지 보장이 아님"
+      },
+      "missing": [
+        "일봉 검증 실패: ValueError: nonfinite or missing OHLCV",
+        "동일 거래일 종가/거래량 독립 교차검증 미통과",
+        "원문·기업 공시 교차검증과 매출/이익 영향 수치 확인 전까지 투자 촉매로 확정하지 않음",
+        "공식 공시 수집 실패: HTTPError"
+      ],
+      "indicators": null,
+      "quote": null,
+      "crosscheck": {
+        "status": "missing"
+      },
+      "news": {
+        "source": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=SOXL&region=US&lang=en-US",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "items": [
+          {
+            "title": "2 Semiconductor ETFs to Watch for Outsized Volume in Trading",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/2-semiconductor-etfs-watch-outsized-151700016.html?.tsrc=rss",
+            "published_at": "2026-12-17T15:17:00+00:00",
+            "verification": "original_retrieved_unsubstantiated",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "url": "https://finance.yahoo.com/markets/stocks/articles/2-semiconductor-etfs-watch-outsized-151700016.html?.tsrc=rss",
+              "retrieved_at": "2026-12-23T01:57:54.567960+00:00",
+              "sha256": "f6f1da9b0a8548acc232083f28e6a2413aa7f66fb59f4f74feffed736566e983",
+              "bytes": 1045088,
+              "title": "2 Semiconductor ETFs to Watch for Outsized Volume in Trading",
+              "published_at": "2026-12-17T15:17:00+00:00",
+              "word_count": 241
+            },
+            "verified_official_links": [],
+            "supported_claims": [],
+            "reason": "원문 조회·발행시각·종목 관련성 확인. 공식 자료와 수치/기간이 일치한 주장만 별도 표시; 가격 인과관계 미확정."
+          },
+          {
+            "title": "Binance opens USDC-settled gold, silver and chip-stock perps with up to 100x leverage",
+            "url": "https://99bitcoins.com/news/binance-usdc-tradfi-perps-gold-silver-100x/?.tsrc=rss",
+            "published_at": "2026-12-21T09:48:09+00:00",
+            "verification": "original_unavailable",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "status": "unavailable",
+              "error": "ValueError",
+              "http_status": null
+            }
+          },
+          {
+            "title": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6%",
+            "url": "https://247wallst.com/investing/2026/12/21/nvidia-rose-1-but-amazons-20-year-nuclear-power-deal-sent-vistra-stock-up-6/?.tsrc=rss",
+            "published_at": "2026-12-21T17:30:00+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          }
+        ],
+        "missing": [
+          "확인 불가·유료·동영상·예산 초과 기사는 미검증 유지. 원문 접근 성공과 사실 대조 성공은 구분."
+        ],
+        "verification_summary": {
+          "not_attempted_budget": 1,
+          "original_retrieved_unsubstantiated": 1,
+          "original_unavailable": 1
+        }
+      },
+      "official_filings": {
+        "status": "unavailable",
+        "items": [],
+        "error": "HTTPError",
+        "http_status": 403,
+        "endpoint": "https://data.sec.gov/submissions/CIK0001424958.json"
+      },
+      "scenario": {
+        "stance": "판단 보류",
+        "horizon": "5–20 거래일 (약 1주–1개월)",
+        "reason": "상장 식별·데이터·교차검증 중 미충족 항목 존재",
+        "cases": [],
+        "basis": "완료된 정규장 일봉만 사용; 장전 뉴스·시세·매크로가 검증된 종합 투자판단은 아님"
+      }
+    },
+    "NVDA": {
+      "listing": {
+        "name": "NVIDIA Corporation - Common Stock",
+        "exchange": "NASDAQ",
+        "etf": "N",
+        "test_issue": "N",
+        "financial_status": "N",
+        "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
+        "file_created_at": "2026-12-22T20:41:00-05:00",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "status": "verified",
+        "expected_name_fragment": "NVIDIA",
+        "caveat": "공식 디렉터리 등재 확인은 실시간 거래정지·상장 유지 보장이 아님"
+      },
+      "missing": [
+        "일봉 검증 실패: ValueError: nonfinite or missing OHLCV",
+        "동일 거래일 종가/거래량 독립 교차검증 미통과",
+        "원문·기업 공시 교차검증과 매출/이익 영향 수치 확인 전까지 투자 촉매로 확정하지 않음",
+        "공식 공시 수집 실패: HTTPError"
+      ],
+      "indicators": null,
+      "quote": null,
+      "crosscheck": {
+        "status": "missing"
+      },
+      "news": {
+        "source": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA&region=US&lang=en-US",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "items": [
+          {
+            "title": "Why FMC Stock Flopped Today",
+            "url": "https://www.fool.com/investing/2026/12/22/why-fmc-stock-flopped-today/?.tsrc=rss",
+            "published_at": "2026-12-23T01:03:21+00:00",
+            "verification": "issuer_not_confirmed_in_original",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "url": "https://www.fool.com/investing/2026/12/22/why-fmc-stock-flopped-today/?.tsrc=rss",
+              "retrieved_at": "2026-12-23T01:57:55.625339+00:00",
+              "sha256": "f8aece662b7488cea6e24042ae8a763cf7d6662bbbe1786d4c3bbbf50a0e1eda",
+              "bytes": 347754,
+              "title": "Why FMC Stock Flopped Today",
+              "published_at": "2026-12-23T00:43:21+00:00",
+              "word_count": 384
+            }
+          },
+          {
+            "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
+            "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html?.tsrc=rss",
+            "published_at": "2026-12-23T00:44:49+00:00",
+            "verification": "original_retrieved_unsubstantiated",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html?.tsrc=rss",
+              "retrieved_at": "2026-12-23T01:57:55.967445+00:00",
+              "sha256": "842a2ddc2dbabc1367b29e5c75e85c9379dc6ea2ed36751cc60b35214449ab87",
+              "bytes": 1039012,
+              "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
+              "published_at": "2026-12-23T00:44:49+00:00",
+              "word_count": 463
+            },
+            "verified_official_links": [],
+            "supported_claims": [],
+            "reason": "원문 조회·발행시각·종목 관련성 확인. 공식 자료와 수치/기간이 일치한 주장만 별도 표시; 가격 인과관계 미확정."
+          },
+          {
+            "title": "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia’s Rebound",
+            "url": "https://finance.yahoo.com/technology/ai/articles/synopsys-snps-could-big-ai-004338577.html?.tsrc=rss",
+            "published_at": "2026-12-23T00:43:38+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "KLA Corp. (KLAC): Why This AI Chip Winner Could Keep Soaring in 2027 as Michael Burry Bets on Nvidia",
+            "url": "https://finance.yahoo.com/technology/ai/articles/kla-corp-klac-why-ai-004129733.html?.tsrc=rss",
+            "published_at": "2026-12-23T00:41:29+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Michael Burry Is Betting on Nvidia’s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch?",
+            "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-betting-nvidia-rebound-004009015.html?.tsrc=rss",
+            "published_at": "2026-12-23T00:40:09+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html?.tsrc=rss",
+            "published_at": "2026-12-23T00:39:37+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+            "url": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/?.tsrc=rss",
+            "published_at": "2026-12-23T00:36:01+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss",
+            "published_at": "2026-12-23T00:30:20+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          }
+        ],
+        "missing": [
+          "확인 불가·유료·동영상·예산 초과 기사는 미검증 유지. 원문 접근 성공과 사실 대조 성공은 구분."
+        ],
+        "verification_summary": {
+          "issuer_not_confirmed_in_original": 1,
+          "not_attempted_budget": 6,
+          "original_retrieved_unsubstantiated": 1
+        }
+      },
+      "official_filings": {
+        "status": "unavailable",
+        "items": [],
+        "error": "HTTPError",
+        "http_status": 403,
+        "endpoint": "https://data.sec.gov/submissions/CIK0001045810.json"
+      },
+      "scenario": {
+        "stance": "판단 보류",
+        "horizon": "5–20 거래일 (약 1주–1개월)",
+        "reason": "상장 식별·데이터·교차검증 중 미충족 항목 존재",
+        "cases": [],
+        "basis": "완료된 정규장 일봉만 사용; 장전 뉴스·시세·매크로가 검증된 종합 투자판단은 아님"
+      }
+    },
+    "AMD": {
+      "listing": {
+        "name": "Advanced Micro Devices, Inc. - Common Stock",
+        "exchange": "NASDAQ",
+        "etf": "N",
+        "test_issue": "N",
+        "financial_status": "N",
+        "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
+        "file_created_at": "2026-12-22T20:41:00-05:00",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "status": "verified",
+        "expected_name_fragment": "Advanced Micro Devices",
+        "caveat": "공식 디렉터리 등재 확인은 실시간 거래정지·상장 유지 보장이 아님"
+      },
+      "missing": [
+        "일봉 검증 실패: ValueError: nonfinite or missing OHLCV",
+        "동일 거래일 종가/거래량 독립 교차검증 미통과",
+        "원문·기업 공시 교차검증과 매출/이익 영향 수치 확인 전까지 투자 촉매로 확정하지 않음",
+        "공식 공시 수집 실패: HTTPError"
+      ],
+      "indicators": null,
+      "quote": null,
+      "crosscheck": {
+        "status": "missing"
+      },
+      "news": {
+        "source": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AMD&region=US&lang=en-US",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "items": [
+          {
+            "title": "Trump signals skepticism on chip export bill in WSJ interview",
+            "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html?.tsrc=rss",
+            "published_at": "2026-12-22T23:31:42+00:00",
+            "verification": "original_retrieved_unsubstantiated",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html?.tsrc=rss",
+              "retrieved_at": "2026-12-23T01:57:56.657316+00:00",
+              "sha256": "1c471ca5d0f34f4467676d0e7b2600dd6c67081b9d7c3272d50be2680df737f7",
+              "bytes": 1049370,
+              "title": "Trump signals skepticism on chip export bill in WSJ interview",
+              "published_at": "2026-12-22T23:31:42+00:00",
+              "word_count": 612
+            },
+            "verified_official_links": [],
+            "supported_claims": [],
+            "reason": "원문 조회·발행시각·종목 관련성 확인. 공식 자료와 수치/기간이 일치한 주장만 별도 표시; 가격 인과관계 미확정."
+          },
+          {
+            "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214502324.html?.tsrc=rss",
+            "published_at": "2026-12-22T21:45:02+00:00",
+            "verification": "original_retrieved_unsubstantiated",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214502324.html?.tsrc=rss",
+              "retrieved_at": "2026-12-23T01:57:57.066271+00:00",
+              "sha256": "51718191c94118e58963a2f641bd2aaac26439270dd12aef1f00d0d10df3b298",
+              "bytes": 1046202,
+              "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
+              "published_at": "2026-12-22T21:45:02+00:00",
+              "word_count": 539
+            },
+            "verified_official_links": [],
+            "supported_claims": [],
+            "reason": "원문 조회·발행시각·종목 관련성 확인. 공식 자료와 수치/기간이 일치한 주장만 별도 표시; 가격 인과관계 미확정."
+          },
+          {
+            "title": "Mizuho Lifts AMD Stock Target to $620 as Congress Votes on Chip Exports",
+            "url": "https://finance.yahoo.com/technology/ai/articles/mizuho-lifts-amd-stock-target-201704250.html?.tsrc=rss",
+            "published_at": "2026-12-22T20:17:04+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
+            "url": "https://finance.yahoo.com/technology/ai/articles/infinity-unveils-ignition-first-universal-191200964.html?.tsrc=rss",
+            "published_at": "2026-12-22T19:12:00+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Why AMD’s Cash Flow Dropped While Sales Surged",
+            "url": "https://www.trefis.com/stock/amd/articles/637559/is-a-30-crash-risk-for-amd-stock-real/2026-12-22?.tsrc=rss",
+            "published_at": "2026-12-22T18:54:27+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "AMD Sinks 8% as Chip Export Bill Clears House 331-0: “Most Sweeping Export Control Legislation in History”",
+            "url": "https://www.tikr.com/blog/amd-sinks-8-as-chip-export-bill-clears-house-331-0-most-sweeping-export-control-legislation-in-history?ref=yahoofinance&tlnk=yf-261222-34v5qgcp&.tsrc=rss",
+            "published_at": "2026-12-22T17:49:14+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules",
+            "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-slide-congress-tightens-174533321.html?.tsrc=rss",
+            "published_at": "2026-12-22T17:45:33+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Nvidia’s Software Moat in Trouble? OpenAI Helped AMD Beat Blackwell on Cost, SemiAnalysis Finds",
+            "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64382467/openai-amd-nvidia-software-moat?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+            "published_at": "2026-12-22T17:00:13+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          }
+        ],
+        "missing": [
+          "확인 불가·유료·동영상·예산 초과 기사는 미검증 유지. 원문 접근 성공과 사실 대조 성공은 구분."
+        ],
+        "verification_summary": {
+          "not_attempted_budget": 6,
+          "original_retrieved_unsubstantiated": 2
+        }
+      },
+      "official_filings": {
+        "status": "unavailable",
+        "items": [],
+        "error": "HTTPError",
+        "http_status": 403,
+        "endpoint": "https://data.sec.gov/submissions/CIK0000002488.json"
+      },
+      "scenario": {
+        "stance": "판단 보류",
+        "horizon": "5–20 거래일 (약 1주–1개월)",
+        "reason": "상장 식별·데이터·교차검증 중 미충족 항목 존재",
+        "cases": [],
+        "basis": "완료된 정규장 일봉만 사용; 장전 뉴스·시세·매크로가 검증된 종합 투자판단은 아님"
+      }
+    },
+    "MU": {
+      "listing": {
+        "name": "Micron Technology, Inc. - Common Stock",
+        "exchange": "NASDAQ",
+        "etf": "N",
+        "test_issue": "N",
+        "financial_status": "N",
+        "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
+        "file_created_at": "2026-12-22T20:41:00-05:00",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "status": "verified",
+        "expected_name_fragment": "Micron",
+        "caveat": "공식 디렉터리 등재 확인은 실시간 거래정지·상장 유지 보장이 아님"
+      },
+      "missing": [
+        "일봉 검증 실패: ValueError: nonfinite or missing OHLCV",
+        "동일 거래일 종가/거래량 독립 교차검증 미통과",
+        "원문·기업 공시 교차검증과 매출/이익 영향 수치 확인 전까지 투자 촉매로 확정하지 않음",
+        "공식 공시 수집 실패: HTTPError"
+      ],
+      "indicators": null,
+      "quote": null,
+      "crosscheck": {
+        "status": "missing"
+      },
+      "news": {
+        "source": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MU&region=US&lang=en-US",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "items": [
+          {
+            "title": "Talk Went From “AI Infrastructure Shortages Through 2031” to Falling Spot Prices, per Dan Niles. Micron’s Floors Matter Now",
+            "url": "https://www.tikr.com/blog/talk-went-from-ai-infrastructure-shortages-through-2031-to-falling-spot-prices-per-dan-niles-microns-floors-matter-now?ref=yahoofinance&tlnk=yf-261222-6gfhr8w5&.tsrc=rss",
+            "published_at": "2026-12-23T01:30:58+00:00",
+            "verification": "original_retrieved_unsubstantiated",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "url": "https://www.tikr.com/blog/talk-went-from-ai-infrastructure-shortages-through-2031-to-falling-spot-prices-per-dan-niles-microns-floors-matter-now?ref=yahoofinance&tlnk=yf-261222-6gfhr8w5&.tsrc=rss",
+              "retrieved_at": "2026-12-23T01:57:57.510222+00:00",
+              "sha256": "924943325ff0a2ec603ece2c5509b6c0ce8365c66f9a4a202aca5c5a4a086c6c",
+              "bytes": 227567,
+              "title": "Talk Went From “AI Infrastructure Shortages Through 2031” to Falling Spot Prices, per Dan Niles. Micron’s",
+              "published_at": "2026-12-23T01:30:55+00:00",
+              "word_count": 853
+            },
+            "verified_official_links": [],
+            "supported_claims": [],
+            "reason": "원문 조회·발행시각·종목 관련성 확인. 공식 자료와 수치/기간이 일치한 주장만 별도 표시; 가격 인과관계 미확정."
+          },
+          {
+            "title": "Prediction: Sandisk Stock Will Skyrocket in 2027 After This Incredible News From Micron Technology",
+            "url": "https://www.fool.com/investing/2026/12/22/prediction-sandisk-stock-will-skyrocket-in-2027-after-this-incredible-news-from-micron-technology/?.tsrc=rss",
+            "published_at": "2026-12-23T01:20:02+00:00",
+            "verification": "original_retrieved_unsubstantiated",
+            "fundamental_impact": null,
+            "causal_claim": null,
+            "original": {
+              "url": "https://www.fool.com/investing/2026/12/22/prediction-sandisk-stock-will-skyrocket-in-2027-after-this-incredible-news-from-micron-technology/?.tsrc=rss",
+              "retrieved_at": "2026-12-23T01:57:57.622845+00:00",
+              "sha256": "6fba0f6001754c816a15492e1ccdf7c813d1b497bcf32a8f09c06ec51563fd9f",
+              "bytes": 368828,
+              "title": "Prediction: Sandisk Stock Will Skyrocket in 2027 After This Incredible News From Micron Technology",
+              "published_at": "2026-12-23T01:00:02+00:00",
+              "word_count": 749
+            },
+            "verified_official_links": [],
+            "supported_claims": [],
+            "reason": "원문 조회·발행시각·종목 관련성 확인. 공식 자료와 수치/기간이 일치한 주장만 별도 표시; 가격 인과관계 미확정."
+          },
+          {
+            "title": "Micron Technology (MU) After The House Passed New AI Chip Export Controls",
+            "url": "https://finance.yahoo.com/technology/ai/articles/micron-technology-mu-house-passed-011038255.html?.tsrc=rss",
+            "published_at": "2026-12-23T01:10:38+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "“How Is That Sustainable?” Kelly Evans Asks of Micron’s $19 Billion, Seven-Day Buyback. Its Remaining $52 Billion Says It Isn’t",
+            "url": "https://www.tikr.com/blog/how-is-that-sustainable-kelly-evans-asks-of-microns-19-billion-seven-day-buyback-its-remaining-52-billion-says-it-isnt?ref=yahoofinance&tlnk=yf-261222-xw28j554&.tsrc=rss",
+            "published_at": "2026-12-23T00:38:31+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Argus Cuts Micron Stock Target by $300 and Still Says Buy",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/argus-cuts-micron-stock-target-201707190.html?.tsrc=rss",
+            "published_at": "2026-12-22T20:17:07+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Jim Cramer: Selling Memory Is “a Real Bad Idea.” Micron’s Sold-Out 2027 HBM Says He Has a Point",
+            "url": "https://www.tikr.com/blog/jim-cramer-selling-memory-is-a-real-bad-idea-microns-sold-out-2027-hbm-says-he-has-a-point?ref=yahoofinance&tlnk=yf-261222-j8rr742x&.tsrc=rss",
+            "published_at": "2026-12-22T20:06:20+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers.",
+            "url": "https://www.fool.com/investing/2026/12/22/micron-just-delivered-another-record-quarter-but-wall-street-is-looking-beyond-the-numbers/?.tsrc=rss",
+            "published_at": "2026-12-22T19:50:02+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          },
+          {
+            "title": "Micron Falls 3% as Congress Sends Trump the “Strongest Package of Export Controls of All Time”",
+            "url": "https://www.tikr.com/blog/micron-falls-3-as-congress-sends-trump-the-strongest-package-of-export-controls-of-all-time?ref=yahoofinance&tlnk=yf-261222-2773xwhv&.tsrc=rss",
+            "published_at": "2026-12-22T19:03:25+00:00",
+            "verification": "not_attempted_budget",
+            "fundamental_impact": null,
+            "causal_claim": null
+          }
+        ],
+        "missing": [
+          "확인 불가·유료·동영상·예산 초과 기사는 미검증 유지. 원문 접근 성공과 사실 대조 성공은 구분."
+        ],
+        "verification_summary": {
+          "not_attempted_budget": 6,
+          "original_retrieved_unsubstantiated": 2
+        }
+      },
+      "official_filings": {
+        "status": "unavailable",
+        "items": [],
+        "error": "HTTPError",
+        "http_status": 403,
+        "endpoint": "https://data.sec.gov/submissions/CIK0000723125.json"
+      },
+      "scenario": {
+        "stance": "판단 보류",
+        "horizon": "5–20 거래일 (약 1주–1개월)",
+        "reason": "상장 식별·데이터·교차검증 중 미충족 항목 존재",
+        "cases": [],
+        "basis": "완료된 정규장 일봉만 사용; 장전 뉴스·시세·매크로가 검증된 종합 투자판단은 아님"
+      }
+    }
+  },
+  "market": {
+    "SPY": {
+      "listing": {
+        "name": "State Street SPDR S&P 500 ETF Trust",
+        "exchange": "P",
+        "etf": "Y",
+        "test_issue": "N",
+        "financial_status": null,
+        "source": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt",
+        "file_created_at": "2026-12-22T20:41:00-05:00",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "status": "verified",
+        "expected_name_fragment": "S&P 500",
+        "caveat": "공식 디렉터리 등재 확인은 실시간 거래정지·상장 유지 보장이 아님"
+      },
+      "missing": [
+        "일봉 검증 실패: ValueError: nonfinite or missing OHLCV",
+        "동일 거래일 종가/거래량 독립 교차검증 미통과"
+      ],
+      "indicators": null,
+      "quote": null,
+      "crosscheck": {
+        "status": "missing"
+      }
+    },
+    "QQQ": {
+      "listing": {
+        "name": "Invesco QQQ Trust, Series 1",
+        "exchange": "NASDAQ",
+        "etf": "Y",
+        "test_issue": "N",
+        "financial_status": "N",
+        "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
+        "file_created_at": "2026-12-22T20:41:00-05:00",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "status": "verified",
+        "expected_name_fragment": "Invesco QQQ",
+        "caveat": "공식 디렉터리 등재 확인은 실시간 거래정지·상장 유지 보장이 아님"
+      },
+      "missing": [
+        "일봉 검증 실패: ValueError: nonfinite or missing OHLCV",
+        "동일 거래일 종가/거래량 독립 교차검증 미통과"
+      ],
+      "indicators": null,
+      "quote": null,
+      "crosscheck": {
+        "status": "missing"
+      }
+    },
+    "SMH": {
+      "listing": {
+        "name": "VanEck Semiconductor ETF",
+        "exchange": "NASDAQ",
+        "etf": "Y",
+        "test_issue": "N",
+        "financial_status": "N",
+        "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
+        "file_created_at": "2026-12-22T20:41:00-05:00",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00",
+        "status": "verified",
+        "expected_name_fragment": "Semiconductor",
+        "caveat": "공식 디렉터리 등재 확인은 실시간 거래정지·상장 유지 보장이 아님"
+      },
+      "missing": [
+        "일봉 검증 실패: ValueError: nonfinite or missing OHLCV",
+        "동일 거래일 종가/거래량 독립 교차검증 미통과"
+      ],
+      "indicators": null,
+      "quote": null,
+      "crosscheck": {
+        "status": "missing"
+      }
+    }
+  },
+  "provenance": {
+    "daily": "Yahoo Finance via yfinance; raw OHLCV + adjusted close for outcomes",
+    "secondary": "Nasdaq historical endpoint; Stooq fallback; daily close and volume",
+    "retrieved_at": "2026-12-23T01:57:48.218063+00:00"
+  },
+  "calendar": {
+    "events": [
+      {
+        "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+        "at_utc": "2026-12-23T13:30:00+00:00",
+        "at_kst": "2026-12-23T22:30:00+09:00",
+        "source": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+        "actual": null,
+        "consensus": null,
+        "previous": null
+      },
+      {
+        "title": "Personal Income and Outlays, November 2026",
+        "at_utc": "2026-12-23T13:30:00+00:00",
+        "at_kst": "2026-12-23T22:30:00+09:00",
+        "source": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+        "actual": null,
+        "consensus": null,
+        "previous": null
+      },
+      {
+        "title": "U.S. International Trade in Goods and Services, November 2026",
+        "at_utc": "2027-01-07T13:30:00+00:00",
+        "at_kst": "2027-01-07T22:30:00+09:00",
+        "source": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+        "actual": null,
+        "consensus": null,
+        "previous": null
+      }
+    ],
+    "sources": [
+      {
+        "name": "BEA",
+        "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+        "status": "live",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00"
+      },
+      {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "live",
+        "retrieved_at": "2026-12-23T01:57:48.218063+00:00"
+      }
+    ],
+    "errors": [
+      {
+        "source": "https://www.bls.gov/schedule/news_release/bls.ics",
+        "error": "ValueError",
+        "reason": "live unavailable and snapshot missing/expired"
+      }
+    ],
+    "warnings": [
+      {
+        "source": "https://www.bls.gov/schedule/news_release/bls.ics",
+        "error": "HTTPError",
+        "http_status": 403
+      },
+      {
+        "source": "BLS monthly HTML",
+        "error": "HTTPError",
+        "http_status": 403
+      },
+      {
+        "source": "FRED major BLS calendar",
+        "error": "ReadTimeout",
+        "http_status": null
+      }
+    ],
+    "missing": [
+      "FOMC 정확한 발표 시각·소매판매·기업 실적 일정 미수집",
+      "발표 실제치·컨센서스·이전치 미수집"
+    ],
+    "coverage": "BLS·BEA 발표 일정 및 FOMC 날짜. FRED 대체 경로는 CPI·PPI·고용보고서 3종만 포함. 그 외 BLS 발표는 미수집. 저장된 BLS 사본은 최대 48시간 유효하며 실시간 조회와 구분."
+  },
+  "outcomes": [
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "HIMS",
+      "stance": "긍정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-22",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "HIMS",
+      "stance": "긍정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-29",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "HIMS",
+      "stance": "긍정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-11-12",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-22",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-29",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-11-12",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-22",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-29",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-11-12",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-22",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-29",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-11-12",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-22",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-29",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-11-12",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-22",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-29",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-11-12",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-22",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-10-29",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-16-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-16",
+      "target_session": "2026-11-12",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-30",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-11-13",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-30",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-11-13",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-30",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-11-13",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-30",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-11-13",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-30",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-11-13",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-30",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-11-13",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-10-30",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-19-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-19",
+      "target_session": "2026-11-13",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-10-26",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-10-26",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-10-26",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-10-26",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-10-26",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-10-26",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-10-26",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-20-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-20",
+      "target_session": "2026-11-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "HIMS",
+      "stance": "중립",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-10-27",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "HIMS",
+      "stance": "중립",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "HIMS",
+      "stance": "중립",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-10-27",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-10-27",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-10-27",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-10-27",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-10-27",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-10-27",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-21-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-21",
+      "target_session": "2026-11-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "HIMS",
+      "stance": "긍정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-10-28",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "HIMS",
+      "stance": "긍정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-04",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "HIMS",
+      "stance": "긍정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-18",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-10-28",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-04",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-18",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "SPCX",
+      "stance": "중립",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-10-28",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "SPCX",
+      "stance": "중립",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-04",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "SPCX",
+      "stance": "중립",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-18",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-10-28",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-04",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-18",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-10-28",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-04",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-18",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-10-28",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-04",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-18",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-10-28",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-04",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-22-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-22",
+      "target_session": "2026-11-18",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-10-29",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-05",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-19",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-10-29",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-05",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-19",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-10-29",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-05",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-19",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-10-29",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-05",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-19",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-10-29",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-05",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-19",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-10-29",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-05",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-19",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-10-29",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-05",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-23-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-23",
+      "target_session": "2026-11-19",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-23",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-23",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-23",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-23",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-23",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-23",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-27-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-27",
+      "target_session": "2026-11-23",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-24",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-24",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-24",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-24",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-24",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-24",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-28-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-10-28",
+      "target_session": "2026-11-24",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-04",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-11",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-25",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-04",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-11",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-25",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-04",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-11",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-25",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-04",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-11",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-25",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-04",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-11",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-25",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-04",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-11",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-25",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "MU",
+      "stance": "중립",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-04",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "MU",
+      "stance": "중립",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-11",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-29-premarket",
+      "symbol": "MU",
+      "stance": "중립",
+      "entry_session": "2026-10-29",
+      "target_session": "2026-11-25",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "HIMS",
+      "stance": "긍정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-05",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "HIMS",
+      "stance": "긍정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-12",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "HIMS",
+      "stance": "긍정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-27",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-05",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-12",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-27",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-05",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-12",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-27",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-05",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-12",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-27",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-05",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-12",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-27",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-05",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-12",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-27",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "MU",
+      "stance": "중립",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-05",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "MU",
+      "stance": "중립",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-12",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-10-30-premarket",
+      "symbol": "MU",
+      "stance": "중립",
+      "entry_session": "2026-10-30",
+      "target_session": "2026-11-27",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-06",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-13",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-30",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-06",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-13",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-30",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-06",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-13",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-30",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-06",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-13",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-30",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-06",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-13",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-30",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-06",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-13",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-30",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-06",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-13",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-02-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-02",
+      "target_session": "2026-11-30",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-09",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-16",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-12-01",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-09",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-16",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-12-01",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-09",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-16",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-12-01",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-09",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-16",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-12-01",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-09",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-16",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-12-01",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-09",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-16",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-12-01",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-09",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-11-16",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-03-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-03",
+      "target_session": "2026-12-01",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-10",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-17",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-12-02",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-10",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-17",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-12-02",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-10",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-17",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-12-02",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-10",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-17",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-12-02",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-10",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-17",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-12-02",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-10",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-17",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-12-02",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-10",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-11-17",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-04-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-04",
+      "target_session": "2026-12-02",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-12-03",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-12-03",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-12-03",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-12-03",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-12-03",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-12-03",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-11-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-05-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-05",
+      "target_session": "2026-12-03",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-12",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-19",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-12-04",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-12",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-19",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-12-04",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-12",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-19",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-12-04",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-12",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-19",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-12-04",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-12",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-19",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-12-04",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-12",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-19",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-12-04",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-12",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-11-19",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-06-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-06",
+      "target_session": "2026-12-04",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-09-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-09",
+      "target_session": "2026-11-13",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-09-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-09",
+      "target_session": "2026-11-20",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-09-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-09",
+      "target_session": "2026-12-07",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-09-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-09",
+      "target_session": "2026-11-13",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-09-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-09",
+      "target_session": "2026-11-20",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-09-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-09",
+      "target_session": "2026-12-07",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-09-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-09",
+      "target_session": "2026-11-13",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-09-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-09",
+      "target_session": "2026-11-20",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-09-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-09",
+      "target_session": "2026-12-07",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-16",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-23",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-12-08",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-16",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-23",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-12-08",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-16",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-23",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-12-08",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-16",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-23",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-12-08",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-16",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-23",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-12-08",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-16",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-23",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-12-08",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-16",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-11-23",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-10-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-10",
+      "target_session": "2026-12-08",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-17",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-24",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-12-09",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-17",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-24",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-12-09",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-17",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-24",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-12-09",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-17",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-24",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-12-09",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-17",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-24",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-12-09",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-17",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-24",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-12-09",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-17",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-11-24",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-11-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-11",
+      "target_session": "2026-12-09",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-18",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-25",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-12-10",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-18",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-25",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-12-10",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-18",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-25",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-12-10",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-18",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-25",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-12-10",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-18",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-25",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-12-10",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "AMD",
+      "stance": "긍정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-18",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "AMD",
+      "stance": "긍정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-25",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "AMD",
+      "stance": "긍정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-12-10",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-18",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-11-25",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-12-premarket",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-12",
+      "target_session": "2026-12-10",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-11-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-01",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-15",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-11-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-01",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-15",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-11-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-01",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-15",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-11-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-01",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-15",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-11-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-01",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-15",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "AMD",
+      "stance": "중립",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-11-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "AMD",
+      "stance": "중립",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-01",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "AMD",
+      "stance": "중립",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-15",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-11-23",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-01",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-16-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-17",
+      "target_session": "2026-12-15",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-11-24",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-11-24",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-11-24",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-11-24",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-11-24",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-11-24",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-11-24",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-02",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-17-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-18",
+      "target_session": "2026-12-16",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-11-25",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-11-25",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-11-25",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-11-25",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-11-25",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "AMD",
+      "stance": "긍정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-11-25",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "AMD",
+      "stance": "긍정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "AMD",
+      "stance": "긍정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-11-25",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-03",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-18-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-19",
+      "target_session": "2026-12-17",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-11-27",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-12-04",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-12-18",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-11-27",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-12-04",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-12-18",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "AMD",
+      "stance": "중립",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-11-27",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "AMD",
+      "stance": "중립",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-12-04",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "AMD",
+      "stance": "중립",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-12-18",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-11-27",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-12-04",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-19-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-20",
+      "target_session": "2026-12-18",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-11-30",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-07",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-21",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-11-30",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-07",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-21",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-11-30",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-07",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-21",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-11-30",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-07",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-21",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-11-30",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-07",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-21",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-11-30",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-07",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-21",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-11-30",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-07",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-20-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-23",
+      "target_session": "2026-12-21",
+      "horizon": 20,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-23",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "TSLA",
+      "stance": "중립",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-23",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-23",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-23",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-23",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-23",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-02",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-09",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-24-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-25",
+      "target_session": "2026-12-23",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-24",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-24",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "SPCX",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-24",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-24",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-24",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-24",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-03",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-10",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-11-25-close",
+      "symbol": "MU",
+      "stance": "부정",
+      "entry_session": "2026-11-27",
+      "target_session": "2026-12-24",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-08",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-15",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-30",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-08",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-15",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-30",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-08",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-15",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-30",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-08",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-15",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-30",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-08",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-15",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-30",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-08",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-15",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-30",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "MU",
+      "stance": "긍정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-08",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "MU",
+      "stance": "긍정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-15",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-02-premarket",
+      "symbol": "MU",
+      "stance": "긍정",
+      "entry_session": "2026-12-02",
+      "target_session": "2026-12-30",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-03-premarket",
+      "symbol": "SOXL",
+      "stance": "중립",
+      "entry_session": "2026-12-03",
+      "target_session": "2026-12-09",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-03-premarket",
+      "symbol": "SOXL",
+      "stance": "중립",
+      "entry_session": "2026-12-03",
+      "target_session": "2026-12-16",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-03-premarket",
+      "symbol": "SOXL",
+      "stance": "중립",
+      "entry_session": "2026-12-03",
+      "target_session": "2026-12-31",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "HIMS",
+      "stance": "중립",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "HIMS",
+      "stance": "중립",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "HIMS",
+      "stance": "중립",
+      "entry_session": "2026-12-07",
+      "target_session": "2027-01-05",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "TSLA",
+      "stance": "긍정",
+      "entry_session": "2026-12-07",
+      "target_session": "2027-01-05",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "SPCX",
+      "stance": "중립",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "SPCX",
+      "stance": "중립",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "SPCX",
+      "stance": "중립",
+      "entry_session": "2026-12-07",
+      "target_session": "2027-01-05",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "SOXL",
+      "stance": "중립",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "SOXL",
+      "stance": "중립",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "SOXL",
+      "stance": "중립",
+      "entry_session": "2026-12-07",
+      "target_session": "2027-01-05",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-12-07",
+      "target_session": "2027-01-05",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "AMD",
+      "stance": "긍정",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "AMD",
+      "stance": "긍정",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "AMD",
+      "stance": "긍정",
+      "entry_session": "2026-12-07",
+      "target_session": "2027-01-05",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "MU",
+      "stance": "긍정",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-11",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "MU",
+      "stance": "긍정",
+      "entry_session": "2026-12-07",
+      "target_session": "2026-12-18",
+      "horizon": 10,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-04-close",
+      "symbol": "MU",
+      "stance": "긍정",
+      "entry_session": "2026-12-07",
+      "target_session": "2027-01-05",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-21",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-29",
+      "horizon": 10,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "HIMS",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2027-01-13",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-21",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-29",
+      "horizon": 10,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "TSLA",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2027-01-13",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-21",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-29",
+      "horizon": 10,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "SPCX",
+      "stance": "긍정",
+      "entry_session": "2026-12-15",
+      "target_session": "2027-01-13",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-21",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-29",
+      "horizon": 10,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "SOXL",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2027-01-13",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-21",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-29",
+      "horizon": 10,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "NVDA",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2027-01-13",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-21",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-29",
+      "horizon": 10,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "AMD",
+      "stance": "부정",
+      "entry_session": "2026-12-15",
+      "target_session": "2027-01-13",
+      "horizon": 20,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "MU",
+      "stance": "긍정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-21",
+      "horizon": 5,
+      "status": "missing_data"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "MU",
+      "stance": "긍정",
+      "entry_session": "2026-12-15",
+      "target_session": "2026-12-29",
+      "horizon": 10,
+      "status": "pending"
+    },
+    {
+      "forecast_id": "2026-12-15-premarket",
+      "symbol": "MU",
+      "stance": "긍정",
+      "entry_session": "2026-12-15",
+      "target_session": "2027-01-13",
+      "horizon": 20,
+      "status": "pending"
+    }
+  ],
+  "listing_sources": [
+    {
+      "url": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
+      "file_created_at": "2026-12-22T20:41:00-05:00",
+      "retrieved_at": "2026-12-23T01:57:48.218063+00:00"
+    },
+    {
+      "url": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt",
+      "file_created_at": "2026-12-22T20:41:00-05:00",
+      "retrieved_at": "2026-12-23T01:57:48.218063+00:00"
+    }
+  ],
+  "listing_errors": [],
+  "quality_failures": [
+    {
+      "scope": "HIMS",
+      "code": "technical_analysis_unverified"
+    },
+    {
+      "scope": "HIMS",
+      "code": "official_filings_unverified",
+      "status": "unavailable",
+      "http_status": 403,
+      "endpoint": "https://data.sec.gov/submissions/CIK0001773751.json"
+    },
+    {
+      "scope": "HIMS",
+      "code": "collection_failure"
+    },
+    {
+      "scope": "TSLA",
+      "code": "technical_analysis_unverified"
+    },
+    {
+      "scope": "TSLA",
+      "code": "official_filings_unverified",
+      "status": "unavailable",
+      "http_status": 403,
+      "endpoint": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    {
+      "scope": "TSLA",
+      "code": "collection_failure"
+    },
+    {
+      "scope": "SPCX",
+      "code": "technical_analysis_unverified"
+    },
+    {
+      "scope": "SPCX",
+      "code": "official_filings_unverified",
+      "status": "unavailable",
+      "http_status": 403,
+      "endpoint": "https://data.sec.gov/submissions/CIK0001181412.json"
+    },
+    {
+      "scope": "SPCX",
+      "code": "collection_failure"
+    },
+    {
+      "scope": "SOXL",
+      "code": "technical_analysis_unverified"
+    },
+    {
+      "scope": "SOXL",
+      "code": "official_filings_unverified",
+      "status": "unavailable",
+      "http_status": 403,
+      "endpoint": "https://data.sec.gov/submissions/CIK0001424958.json"
+    },
+    {
+      "scope": "SOXL",
+      "code": "collection_failure"
+    },
+    {
+      "scope": "NVDA",
+      "code": "technical_analysis_unverified"
+    },
+    {
+      "scope": "NVDA",
+      "code": "official_filings_unverified",
+      "status": "unavailable",
+      "http_status": 403,
+      "endpoint": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    {
+      "scope": "NVDA",
+      "code": "collection_failure"
+    },
+    {
+      "scope": "AMD",
+      "code": "technical_analysis_unverified"
+    },
+    {
+      "scope": "AMD",
+      "code": "official_filings_unverified",
+      "status": "unavailable",
+      "http_status": 403,
+      "endpoint": "https://data.sec.gov/submissions/CIK0000002488.json"
+    },
+    {
+      "scope": "AMD",
+      "code": "collection_failure"
+    },
+    {
+      "scope": "MU",
+      "code": "technical_analysis_unverified"
+    },
+    {
+      "scope": "MU",
+      "code": "official_filings_unverified",
+      "status": "unavailable",
+      "http_status": 403,
+      "endpoint": "https://data.sec.gov/submissions/CIK0000723125.json"
+    },
+    {
+      "scope": "MU",
+      "code": "collection_failure"
+    },
+    {
+      "scope": "calendar",
+      "code": "calendar_unavailable",
+      "source": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "error": "ValueError",
+      "reason": "live unavailable and snapshot missing/expired"
+    }
+  ],
+  "core_price_volume_verified": false,
+  "outcome_summary": {
+    "5": {
+      "evaluated": 0,
+      "pending": 0,
+      "missing_data": 197,
+      "directional_sample_size": 0,
+      "direction_accuracy": null,
+      "mean_excess_return": null
+    },
+    "10": {
+      "evaluated": 0,
+      "pending": 7,
+      "missing_data": 190,
+      "directional_sample_size": 0,
+      "direction_accuracy": null,
+      "mean_excess_return": null
+    },
+    "20": {
+      "evaluated": 0,
+      "pending": 36,
+      "missing_data": 161,
+      "directional_sample_size": 0,
+      "direction_accuracy": null,
+      "mean_excess_return": null
+    }
+  }
+}
