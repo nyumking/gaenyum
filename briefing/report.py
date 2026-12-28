@@ -35,6 +35,8 @@ def markdown(report):
             lines += [row['scenario']['product_risk']]
         filings = row.get('official_filings', {})
         lines += [f"SEC 확인 상태: {filings.get('status', 'unavailable')} · 원문 확인 {filings.get('originals_verified', 0)}건"]
+        if filings.get('mode')=='official_quarter_index':
+            lines.append('SEC 분기 누적 색인으로 원문을 확인했습니다. 전 영업일 이후 공시와 전체 목록은 미확인입니다.')
         if filings.get('archive_last_modified'):
             lines.append(f"SEC 야간 일괄 색인 기준 {filings['archive_last_modified']} · 실시간 색인은 미확인")
         for item in row.get('news', {}).get('items', []):

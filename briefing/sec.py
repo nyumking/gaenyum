@@ -67,11 +67,20 @@ def collect(symbol, now):
         try:
             data, modified = lookup(cik, now, agent, _INDEX, pace)
         except Exception as bulk_error:
+            from . import edgar_index
             exc.bulk_error = type(bulk_error).__name__
-            raise exc from bulk_error
-        fallback = {'primary_http_status': code, 'archive_last_modified': modified,
-                    'primary_url': url, 'mode': 'official_nightly_index'}
-        url = BULK
+            try:
+                data = edgar_index.lookup(symbol, cik, now, agent, _INDEX, pace, set(KNOWN_CIKS.values()))
+            except Exception as index_error:
+                exc.index_error = type(index_error).__name__
+                raise exc from index_error
+            fallback = {'primary_http_status': code, 'primary_url':url,
+                        'mode':'official_quarter_index', 'bulk_error':exc.bulk_error}
+            url = edgar_index.BASE+'edgar/full-index/'
+        else:
+            fallback = {'primary_http_status': code, 'archive_last_modified': modified,
+                        'primary_url': url, 'mode': 'official_nightly_index'}
+            url = BULK
     if symbol not in data.get('tickers', []):
         raise ValueError('SEC issuer ticker mismatch')
     # Current SEC submissions metadata is the issuer identity, not exchange listing proof.

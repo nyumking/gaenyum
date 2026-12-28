@@ -107,3 +107,18 @@ def test_watchlist_and_indicators():
     ind=core.indicators(f,f)
     assert ind['sma_60']==pytest.approx(f.Close.tail(60).mean())
     assert ind['return_5']==round(f.Close.iloc[-1]/f.Close.iloc[-6]-1,6)
+
+
+def test_filing_index_rejects_different_issuer_and_future_time():
+    from briefing.edgar_index import parse_rows, primary
+    accession='0001628280-26-077532'
+    prefix='1318605|Tesla|8-K|2026-12-07|edgar/data/'
+    rows=parse_rows([prefix+'1318605/'+accession+'.txt',prefix+'123/'+accession+'.txt'],{'1318605'})
+    assert len(rows)==1
+    doc='/Archives/edgar/data/1318605/000162828026077532/t.htm'
+    html=('<div>Accepted</div><div>2026-12-07 12:00:00</div><table class="tableFile">'
+          f'<tr><td>1</td><td></td><td><a href="/ix?doc={doc}">t.htm</a> iXBRL</td><td>8-K</td></tr></table>')
+    now=datetime(2026,12,7,17,tzinfo=timezone.utc)
+    assert primary(html,'1318605',accession,'8-K',now)==('t.htm',now.isoformat())
+    with pytest.raises(ValueError): primary(html,'723125',accession,'8-K',now)
+    with pytest.raises(ValueError): primary(html,'1318605',accession,'8-K',now.replace(hour=16))

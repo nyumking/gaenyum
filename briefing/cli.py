@@ -78,7 +78,8 @@ def build(now, mode, state, scheduled=False, clock=None):
         except Exception as exc:
             row['official_filings'] = {'status': 'unavailable', 'items': [], 'error': type(exc).__name__,
                 'http_status': getattr(getattr(exc, 'response', None), 'status_code', None),
-                'endpoint': safe_endpoint(exc), 'bulk_error': getattr(exc, 'bulk_error', None)}
+                'endpoint': safe_endpoint(exc), 'bulk_error': getattr(exc, 'bulk_error', None),
+                'index_error': getattr(exc, 'index_error', None)}
             row['missing'].append(f'공식 공시 수집 실패: {type(exc).__name__}')
         if row.get('news'):
             row['news'] = verify_feed(row['news'], symbol, row.get('official_filings', {}), now, news_cache)
