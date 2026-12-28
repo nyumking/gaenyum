@@ -16,6 +16,12 @@ def markdown(report):
     for symbol, row in report['symbols'].items():
         lines += ['', f'## {symbol}', '', f"공식 종목 식별: {row['listing']['status']} · {row['listing'].get('name', '확인 불가')}"]
         lines += [f"시세/거래량 교차검증: {row.get('crosscheck', {}).get('status', 'missing')}"]
+        if row.get('crosscheck', {}).get('source'):
+            lines.append(f"교차검증 출처 {row['crosscheck']['source']}")
+        if row.get('daily_attempts') or row.get('secondary_attempts'):
+            attempts = row.get('daily_attempts', []) + row.get('secondary_attempts', [])
+            lines.append('일봉 수집 경로 ' + ' → '.join(
+                a['provider']+' ('+str(a.get('status') or a.get('http_status') or a.get('error'))+')' for a in attempts))
         q = row.get('quote')
         if q:
             lines += [f"장전/시간외 관측가: {q['price']} · {q['observed_at']} · {q['status']} ({q['session']})"]
@@ -29,6 +35,8 @@ def markdown(report):
             lines += [row['scenario']['product_risk']]
         filings = row.get('official_filings', {})
         lines += [f"SEC 확인 상태: {filings.get('status', 'unavailable')} · 원문 확인 {filings.get('originals_verified', 0)}건"]
+        if filings.get('archive_last_modified'):
+            lines.append(f"SEC 야간 일괄 색인 기준 {filings['archive_last_modified']} · 실시간 색인은 미확인")
         for item in row.get('news', {}).get('items', []):
             lines += [f"- 뉴스 [{item['title']}]({item['url']}) ({item['published_at']}, {item['verification']})"]
             original = item.get('original', {})

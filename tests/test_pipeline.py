@@ -25,7 +25,7 @@ def test_end_to_end_missing_and_verified(monkeypatch, tmp_path):
     assert result['status'] == 'degraded'
     assert result['symbols']['SPCX']['scenario']['stance'] == '판단 보류'
     assert result['symbols']['TSLA']['scenario']['stance'] == '중립'
-    assert len(result['outcomes']) == 18  # 6 valid symbols × 3 horizons
+    assert len(result['outcomes']) == 15  # 5 valid symbols × 3 horizons after removing SOXL
     write_report(result, tmp_path/'output')
     assert 'NaN' not in (tmp_path/'output/briefing.json').read_text()
     assert '판단 보류' in (tmp_path/'output/briefing.md').read_text()

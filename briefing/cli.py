@@ -8,7 +8,7 @@ from . import providers as p
 from .core import SYMBOLS, BENCHMARKS, session_context, validate_bars, indicators, crosscheck, scenarios
 from .outcomes import save_snapshot, evaluate, summarize
 from .report import write_report
-from .audit import write_receipt
+from .audit import write_receipt, slot_ok
 from .news_verify import verify_feed
 
 
@@ -18,7 +18,7 @@ def build(now, mode, state, scheduled=False, clock=None):
         'generated_at_kst': now.astimezone(ZoneInfo('Asia/Seoul')).isoformat(),
         'mode': mode, 'context': context, 'status': 'collecting', 'symbols': {}, 'market': {},
         'provenance': {'daily': 'Yahoo Finance via yfinance; raw OHLCV + adjusted close for outcomes',
-                       'secondary': 'Nasdaq historical endpoint; Stooq fallback; daily close and volume',
+                       'secondary': 'Nasdaq historical endpoint; Stock Analysis or Stooq fallback; daily close and volume',
                        'retrieved_at': now.isoformat()},
         'calendar': {'events': [], 'sources': [], 'errors': [], 'missing': [], 'coverage': 'not collected'},
         'outcomes': []}
@@ -37,19 +37,23 @@ def build(now, mode, state, scheduled=False, clock=None):
             row['missing'].append('공식 종목 식별 미검증: 시세 분석 보류')
             continue
         try:
-            frame = validate_bars(p.yahoo_daily(symbol, last), last)
+            frame, row['daily_attempts'] = p.validated_history(symbol, last)
             histories[symbol] = frame
             row['daily_as_of'] = str(frame.index[-1].date())
             row['daily_rows'] = len(frame)
-            if 'Stock Splits' in frame and frame['Stock Splits'].tail(220).ne(0).any():
+            row['split_checked'] = bool('Stock Splits' in frame and frame['Stock Splits'].tail(220).eq(0).all())
+            if 'Stock Splits' in frame and not row['split_checked']:
                 row['missing'].append('최근 220거래일 주식분할: 원시 가격 지표 왜곡 가능, 판단 보류')
             try:
                 second, url = p.secondary_daily(symbol, last)
                 validate_bars(second, last) if len(second) >= 60 else _validate_secondary(second)
+                row['secondary_attempts'] = second.attrs.get('attempts', [])
                 row['crosscheck'] = {**crosscheck(frame, second), 'source': url, 'retrieved_at': now.isoformat()}
             except Exception as exc:
+                row['secondary_attempts'] = getattr(exc, 'attempts', [])
                 row['missing'].append(f'독립 시세/거래량 수집 실패: {type(exc).__name__}')
         except Exception as exc:
+            row['daily_attempts'] = getattr(exc, 'attempts', [])
             row['missing'].append(f'일봉 검증 실패: {type(exc).__name__}: {str(exc)[:120] if isinstance(exc, ValueError) else "provider unavailable"}')
     spy = histories.get('SPY')
     news_cache = {}
@@ -74,7 +78,7 @@ def build(now, mode, state, scheduled=False, clock=None):
         except Exception as exc:
             row['official_filings'] = {'status': 'unavailable', 'items': [], 'error': type(exc).__name__,
                 'http_status': getattr(getattr(exc, 'response', None), 'status_code', None),
-                'endpoint': safe_endpoint(exc)}
+                'endpoint': safe_endpoint(exc), 'bulk_error': getattr(exc, 'bulk_error', None)}
             row['missing'].append(f'공식 공시 수집 실패: {type(exc).__name__}')
         if row.get('news'):
             row['news'] = verify_feed(row['news'], symbol, row.get('official_filings', {}), now, news_cache)
@@ -98,7 +102,7 @@ def build(now, mode, state, scheduled=False, clock=None):
     result['quality_failures'] = quality_failures(result)
     result['status'] = 'degraded' if result['quality_failures'] else 'partial'
     result['core_price_volume_verified'] = all(r['crosscheck']['status'] == 'verified' for r in rows.values())
-    if context['scheduled_session_valid']:
+    if context['scheduled_session_valid'] and (not scheduled or slot_ok(result)):
         save_snapshot(result, Path(state)/'forecasts')
     result['outcomes'] = evaluate(Path(state)/'forecasts', histories, now)
     result['outcome_summary'] = summarize(result['outcomes'])
@@ -127,6 +131,9 @@ def quality_failures(result):
                 'endpoint': filings.get('endpoint')})
         if any('수집 실패' in m or '시세 실패' in m for m in row['missing']):
             failures.append({'scope': symbol, 'code': 'collection_failure'})
+    for symbol, row in result.get('market', {}).items():
+        if row['crosscheck']['status'] != 'verified':
+            failures.append({'scope': symbol, 'code': 'benchmark_unverified'})
     for error in result['calendar']['errors']:
         failures.append({'scope': 'calendar', 'code': 'calendar_unavailable', **error})
     return failures

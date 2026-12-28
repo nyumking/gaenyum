@@ -10,7 +10,7 @@ import pandas as pd
 import requests
 import yfinance as yf
 from icalendar import Calendar
-from .core import EXPECTED
+from .core import EXPECTED, validate_bars
 
 LIST_URLS = ['https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt',
              'https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt']
@@ -69,6 +69,40 @@ def yahoo_daily(symbol, cutoff):
     frame.index = pd.to_datetime(frame.index).tz_localize(None).normalize()
     return frame.loc[frame.index <= pd.Timestamp(cutoff)]
 
+def failure(name, exc):
+    return {'provider': name, 'error': type(exc).__name__,
+            'http_status': getattr(getattr(exc, 'response', None), 'status_code', None)}
+
+
+def validated_history(symbol, cutoff):
+    """Retry the entire feed; do not fill, interpolate or splice candles."""
+    attempts = []
+    for method in ('download', 'history'):
+        frame = None
+        try:
+            if method == 'download':
+                frame = yahoo_daily(symbol, cutoff)
+            else:
+                end = pd.Timestamp(cutoff)
+                frame = yf.Ticker(symbol).history(start=str((end-timedelta(days=550)).date()),
+                    end=str((end+timedelta(days=1)).date()), interval='1d', auto_adjust=False,
+                    actions=True, raise_errors=True, timeout=15)
+                frame.index = pd.to_datetime(frame.index).tz_localize(None).normalize()
+                frame = frame.loc[frame.index <= end]
+            validate_bars(frame, cutoff)
+            attempts.append({'provider': 'yahoo.'+method, 'status': 'validated'})
+            return frame, attempts
+        except Exception as exc:
+            info = failure('yahoo.'+method, exc)
+            if frame is not None and not frame.empty:
+                cols = [c for c in ('Open','High','Low','Close','Volume') if c in frame]
+                info['missing_dates'] = [str(d)[:10] for d in frame.index[frame[cols].isna().any(axis=1)][:8]]
+            attempts.append(info)
+    exc = ValueError('no complete, valid daily history')
+    exc.attempts = attempts
+    raise exc
+
+
 def stooq_daily(symbol, cutoff):
     url = f'https://stooq.com/q/d/l/?s={symbol.lower()}.us&i=d&d1={(pd.Timestamp(cutoff)-timedelta(days=15)):%Y%m%d}&d2={pd.Timestamp(cutoff):%Y%m%d}'
     frame = pd.read_csv(io.StringIO(fetch(url)), parse_dates=['Date']).set_index('Date').sort_index()
@@ -125,7 +159,7 @@ def nasdaq_daily(symbol, cutoff):
     response = requests.get(url, params={'assetclass': asset, 'limit': 20,
         'fromdate': str(pd.Timestamp(cutoff).date()-timedelta(days=15)), 'todate': str(cutoff)},
         headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json', 'Origin': 'https://www.nasdaq.com'},
-        timeout=(10, 25))
+        timeout=(5, 10))
     response.raise_for_status()
     data = response.json().get('data')
     if not data or data.get('symbol') != symbol:
@@ -138,11 +172,50 @@ def nasdaq_daily(symbol, cutoff):
     return frame, response.url
 
 
+def stockanalysis_daily(symbol, cutoff):
+    kind = 'etf' if symbol in ('SPY','QQQ','SMH','SOXL') else 'stocks'
+    url = f'https://stockanalysis.com/{kind}/{symbol.lower()}/history/'
+    soup = BeautifulSoup(fetch(url), 'html.parser')
+    title = soup.title.get_text(strip=True) if soup.title else ''
+    if not (f'({symbol})' in title or title.startswith(symbol+' ')):
+        raise ValueError('history title does not match ticker')
+    table = soup.select_one('table')
+    if table is None:
+        raise ValueError('no history')
+    labels = [h.get_text(strip=True) for h in table.select('thead th')]
+    if labels[:5] != ['Date','Open','High','Low','Close'] or labels[-1:] != ['Volume']:
+        raise ValueError('history columns changed')
+    for tr in table.select('tbody tr'):
+        cells = [c.get_text(strip=True) for c in tr.select('td')]
+        if len(cells) != len(labels):
+            continue
+        day = datetime.strptime(cells[0], '%b %d, %Y').date()
+        if str(day) == str(cutoff):
+            vals = [float(cells[i].replace(',', '')) for i in [1,2,3,4,-1]]
+            return pd.DataFrame([vals], columns=['Open','High','Low','Close','Volume'],
+                                index=pd.DatetimeIndex([day])), url
+    raise ValueError('expected trading day not found')
+
+
 def secondary_daily(symbol, cutoff):
-    try:
-        return nasdaq_daily(symbol, cutoff)
-    except (requests.RequestException, ValueError, KeyError, TypeError):
-        return stooq_daily(symbol, cutoff)
+    attempts = []
+    for fetcher in (nasdaq_daily, stockanalysis_daily, stooq_daily):
+        try:
+            frame, url = fetcher(symbol, cutoff)
+            if (frame.empty or frame.index.has_duplicates or not frame.index.is_monotonic_increasing
+                    or str(frame.index[-1].date()) != str(cutoff)):
+                raise ValueError('incomplete secondary session')
+            import math
+            if not all(math.isfinite(v) and v > 0 for v in (frame.Close.iloc[-1], frame.Volume.iloc[-1])):
+                raise ValueError('invalid secondary quote')
+            # An available quote must face crosscheck, never shop for a matching number.
+            frame.attrs['attempts'] = attempts + [{'provider': fetcher.__name__, 'status':'available'}]
+            return frame, url
+        except Exception as exc:
+            attempts.append(failure(fetcher.__name__, exc))
+    exc = ValueError('secondary prices unavailable')
+    exc.attempts = attempts
+    raise exc
 
 
 def fomc_events(html, now, source):

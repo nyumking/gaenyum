@@ -124,7 +124,7 @@ def bls_calendar(now, fetcher, cache_path):
     except Exception as exc:
         failures.append({'source': BLS, 'error': type(exc).__name__, 'http_status': getattr(getattr(exc, 'response', None), 'status_code', None)})
     try:
-        months = sorted({(now-timedelta(days=1)).strftime('%Y/%m'), now.strftime('%Y/%m'), (now+timedelta(days=30)).strftime('%Y/%m')})
+        months = sorted({(now+timedelta(days=d)).strftime('%Y/%m') for d in range(-1,31)})
         events = []
         for month in months:
             url = f'https://www.bls.gov/schedule/{month}_sched_list.htm'
@@ -139,7 +139,8 @@ def bls_calendar(now, fetcher, cache_path):
         failures.append({'source': 'BLS monthly HTML', 'error': type(exc).__name__, 'http_status': getattr(getattr(exc, 'response', None), 'status_code', None)})
     # Official Federal Reserve republication: only three explicitly covered releases.
     try:
-        months = sorted({(now-timedelta(days=1)).strftime('%Y/%m'), now.strftime('%Y/%m'), (now+timedelta(days=30)).strftime('%Y/%m')})
+        # Include every intervening month, including February in a 31-day window.
+        months = sorted({(now+timedelta(days=d)).strftime('%Y/%m') for d in range(-1,31)})
         events, urls = [], []
         for month in months:
             year, number = map(int, month.split('/'))

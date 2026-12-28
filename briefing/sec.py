@@ -56,7 +56,22 @@ def collect(symbol, now):
     if not cik:
         return {'status': 'issuer_unresolved', 'items': [], 'missing': ['SEC 공식 CIK 매핑 미확인; 다른 발행사 공시 사용 금지']}
     url = f'https://data.sec.gov/submissions/CIK{int(cik):010d}.json'
-    data = sec_json(url, agent)
+    fallback = {}
+    try:
+        data = sec_json(url, agent)
+    except requests.RequestException as exc:
+        from .bulk import lookup, BULK
+        code = getattr(exc.response, 'status_code', None)
+        if code not in (None, 403, 500, 502, 503, 504):
+            raise
+        try:
+            data, modified = lookup(cik, now, agent, _INDEX, pace)
+        except Exception as bulk_error:
+            exc.bulk_error = type(bulk_error).__name__
+            raise exc from bulk_error
+        fallback = {'primary_http_status': code, 'archive_last_modified': modified,
+                    'primary_url': url, 'mode': 'official_nightly_index'}
+        url = BULK
     if symbol not in data.get('tickers', []):
         raise ValueError('SEC issuer ticker mismatch')
     # Current SEC submissions metadata is the issuer identity, not exchange listing proof.
@@ -103,7 +118,8 @@ def collect(symbol, now):
             item['original'] = {'status': 'unavailable', 'error': type(exc).__name__,
                 'http_status': getattr(getattr(exc, 'response', None), 'status_code', None)}
     count = sum(x.get('verification') == 'official_original_retrieved' for x in items)
-    return {'status': 'originals_verified' if count else ('no_recent_filings' if not items else 'metadata_only'),
+    return {**fallback, 'status': 'originals_verified' if count else (
+            'metadata_only' if items or fallback else 'no_recent_filings'),
         'source': url, 'retrieved_at': datetime.now(timezone.utc).isoformat(), 'issuer': data['name'],
         'cik': str(int(cik)), 'items': items, 'originals_verified': count,
         'missing': ['원문 확인은 재무 전망/주가 인과관계 확정이 아님; 공시별 확인 상태 참조']}

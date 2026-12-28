@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 import pandas_market_calendars as mcal
 
-SYMBOLS = ['HIMS', 'TSLA', 'SPCX', 'SOXL', 'NVDA', 'AMD', 'MU']
+SYMBOLS = ['HIMS', 'TSLA', 'SPCX', 'NVDA', 'AMD', 'MU']
 EXPECTED = {'HIMS': 'Hims', 'TSLA': 'Tesla', 'SPCX': 'Space',
             'SOXL': 'Daily Semiconductor Bull', 'NVDA': 'NVIDIA',
             'AMD': 'Advanced Micro Devices', 'MU': 'Micron',
@@ -91,7 +91,9 @@ def indicators(frame, benchmark):
            'obv': obv.iloc[-1], 'obv_change_5': obv.iloc[-1]-obv.iloc[-6],
            'dollar_volume': c.iloc[-1]*v.iloc[-1], 'rs_20_vs_spy': rs,
            'support_20': frame.Low.tail(20).min(), 'resistance_20': frame.High.tail(20).max()}
-    for n in [5, 10, 20, 50, 200]:
+    for n in (5, 10, 20):
+        out[f'return_{n}'] = c.iloc[-1] / c.iloc[-n-1] - 1
+    for n in [5, 10, 20, 50, 60, 200]:
         out[f'sma_{n}'] = c.rolling(n).mean().iloc[-1]
     return {k: number(x) for k, x in out.items()}
 
