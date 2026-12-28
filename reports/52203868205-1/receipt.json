@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "event": "push",
+  "cron": null,
+  "mode": "close",
+  "run_id": "52203868205",
+  "attempt": "1",
+  "commit": "5f587ac3c06f0465b69cfd44b3a27c7f83a7377f",
+  "ref": "refs/heads/main",
+  "generated_at_utc": "2026-12-28T01:41:20.749454+00:00",
+  "generated_at_kst": "2026-12-28T10:41:20.749454+09:00",
+  "nominal_slot_utc": "2026-12-25T22:00:00+00:00",
+  "delay_minutes": 3101.35,
+  "scheduled_slot_valid": false,
+  "report_status": "degraded",
+  "files": {
+    "briefing.md": {
+      "sha256": "ba35c7aa4f6c3dbb9a71a2b84946160e25b306be7c0c27c1fd13f19b02e95aa9",
+      "bytes": 89408
+    },
+    "briefing.json": {
+      "sha256": "544cedc8db47934ffe0b9d3149d8fe2f0da0e13d858c64a4c456f433289bd1fc",
+      "bytes": 354545
+    }
+  }
+}
